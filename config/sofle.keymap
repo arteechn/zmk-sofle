@@ -31,6 +31,26 @@
             time-to-max-speed-ms = <400>;      // 500
             delay-ms = <0>;                   //   10
         };
+
+        media_ff_next: media_ff_next {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp C_FF>, <&kp C_NEXT>;
+            mods = <(MOD_LALT|MOD_RALT)>;
+        };
+
+        media_rw_prev: media_rw_prev {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp C_RW>, <&kp C_PREV>;
+            mods = <(MOD_LALT|MOD_RALT)>;
+        };
+
+        media_encoder: media_encoder {
+            compatible = "zmk,behavior-sensor-rotate";
+            #sensor-binding-cells = <0>;
+            bindings = <&media_ff_next>, <&media_rw_prev>;
+        };
     };
 
     scroll_encoder: scroll_encoder {
@@ -74,7 +94,7 @@
 &kp C_PLAY_PAUSE      &kp LEFT_GUI    &kp LEFT_ALT  &kp CAPSLOCK    &mo 1             &kp SPACE    &trans         &kp BACKSPACE  &mo 2             &kp CAPSLOCK    &kp LEFT_ALT  &kp LEFT_GUI
             >;
 
-            sensor-bindings = <&inc_dec_kp C_FF C_RW>;
+            sensor-bindings = <&media_encoder>;
             display-name = "Write";
         };
 
