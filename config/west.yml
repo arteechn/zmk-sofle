@@ -4,8 +4,6 @@ manifest:
       url-base: https://github.com/zmkfirmware
     - name: cormoran
       url-base: https://github.com/cormoran
-    - name: gpeye
-      url-base: https://github.com/GPeye
   projects:
     - name: zmk
       remote: cormoran
@@ -19,8 +17,5 @@ manifest:
       remote: cormoran
       revision: main
       import: true
-    - name: urchin-peripheral-animation
-      remote: gpeye
-      revision: main
   self:
     path: config
