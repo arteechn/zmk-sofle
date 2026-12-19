@@ -2,13 +2,23 @@ manifest:
   remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
+    - name: cormoran
+      url-base: https://github.com/cormoran
     - name: gpeye
       url-base: https://github.com/GPeye
   projects:
     - name: zmk
-      remote: zmkfirmware
-      revision: v0.2.1
+      remote: cormoran
+      revision: main+custom-studio-protocol
       import: app/west.yml
+    - name: zmk-feature-runtime-macro
+      remote: cormoran
+      revision: main
+      import: true
+    - name: zmk-feature-runtime-combo
+      remote: cormoran
+      revision: main
+      import: true
     - name: urchin-peripheral-animation
       remote: gpeye
       revision: main
