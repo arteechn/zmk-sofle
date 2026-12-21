@@ -17,5 +17,8 @@ manifest:
       remote: cormoran
       revision: main
       import: true
+    - name: zmk-module-ble-management
+      remote: cormoran
+      revision: main
   self:
     path: config
