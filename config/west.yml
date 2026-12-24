@@ -7,7 +7,7 @@ manifest:
   projects:
     - name: zmk
       remote: cormoran
-      revision: main+custom-studio-protocol
+      revision: main+dya
       import: app/west.yml
     - name: zmk-feature-runtime-macro
       remote: cormoran
@@ -24,5 +24,8 @@ manifest:
       remote: cormoran
       revision: codex/custom-rpc-rewrite
       import: true
+    - name: zmk-module-settings-rpc
+      remote: cormoran
+      revision: main
   self:
     path: config
