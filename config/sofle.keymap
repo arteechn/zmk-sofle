@@ -102,11 +102,11 @@
 
         macOS {
             bindings = <
-&trans            &trans              &trans  &trans  &trans  &trans    &kp LG(LS(N4))  &trans  &trans  &trans  &trans  &trans                 &trans
-&trans            &trans              &trans  &trans  &trans  &trans    &trans          &trans  &trans  &trans  &trans  &trans                 &kp LA(BACKSPACE)
-&mt LEFT_GUI TAB  &mt LEFT_CONTROL A  &trans  &trans  &trans  &trans    &trans          &trans  &trans  &trans  &trans  &mt LEFT_CONTROL SEMI  &mt LEFT_GUI APOS
-&trans            &trans              &trans  &trans  &trans  &trans    &trans          &trans  &trans  &trans  &trans  &trans                 &trans
-&trans            &trans              &trans  &trans  &trans  &trans    &trans          &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
             >;
 
             sensor-bindings = <&media_encoder>;
